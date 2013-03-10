@@ -5,4 +5,4 @@ Replacement for the ToDo file in the source!
 * Debconf for picking interfaces -> classes
 * Command line option to use iptables-test debugging 
 * Some smarter rulesets (ECN? NFS?)
-* ULOG support, not LOG
+* ~~ULOG~~ NFLOG support, not LOG
