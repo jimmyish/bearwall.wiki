@@ -10,5 +10,5 @@ Old ToDo from the source:
 
 Jamie's wishlist:
 * Add a /etc/bearwall/bearwall.conf file to start allowing configuration outside of the ruleset
-* * For a start, configure the LOG rules for the default rulesets - LOG, NFLOG, no log etc
-* * Other shit that I forget right now
+ * For a start, configure the LOG rules for the default rulesets - LOG, NFLOG, no log etc
+ * Other shit that I forget right now
