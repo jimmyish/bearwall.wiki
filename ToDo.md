@@ -12,3 +12,8 @@ Jamie's wishlist:
 * Add a /etc/bearwall/bearwall.conf file to start allowing configuration outside of the ruleset
  * For a start, configure the LOG rules for the default rulesets - LOG, NFLOG, no log etc
  * Other shit that I forget right now
+
+Chris's wishlist:
+* Have stricter versions of udp-strict and tcp-strict
+* Produce bearwall output (rule errors, etc) when init script is used
+* Don't take 40+ seconds to generate and apply a firewall to a machine with many rules/interfaces blocking forwarding the whole time
