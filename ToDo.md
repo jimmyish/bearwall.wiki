@@ -23,3 +23,4 @@ Nathan's wishlist:
 * Custom rulesets can be specified in /etc and not just /usr
 * Warning when you don't have a config for the loopback
 * Warning when a file exists in interfaces.d without a .if extension (possibly provide a script to assign a class to an existing interface?)
+* Provide a nice way to manipulate the OUTPUT(nat) chain (so I can rewrite outbound ports)
