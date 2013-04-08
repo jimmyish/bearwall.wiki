@@ -17,3 +17,9 @@ Chris's wishlist:
 * Have stricter versions of udp-strict and tcp-strict
 * Produce bearwall output (rule errors, etc) when init script is used
 * Don't take 40+ seconds to generate and apply a firewall to a machine with many rules/interfaces blocking forwarding the whole time
+
+Nathan's wishlist:
+* Add more useful and common rulesets (ssh ratelimiting, 
+* Custom rulesets can be specified in /etc and not just /usr
+* Warning when you don't have a config for the loopback
+* Warning when a file exists in interfaces.d without a .if extension (possibly provide a script to assign a class to an existing interface?)
