@@ -15,7 +15,15 @@ The main engine is a script called "firewall". When you run it it sets up some c
 
 ## The hosts.d directory
 
-This is like the interfaces.d directory, except it's not limited per interface. This is useful if you wish to provide rules for all packets on all interfaces (eg: TypeOfService munging) or if you want to have rules that effect a host no matter which interface packets arrive/leave by. This directory doesn't get used much, but the support is there should you want it :)
+This is like the interfaces.d directory, except it's not limited per interface. This is useful if you wish to provide rules for all packets on all interfaces (eg: TypeOfService munging) or if you want to have rules that effect a host no matter which interface packets arrive/leave by. Configuration files are named with `.host` appended to it, for example `ssh.host`. This directory doesn't get used much, but the support is there should you want it :)
+
+The hosts.d directory is intended for advanced users who want to override the way bearwall generates interface policies. Configuration files added in this directory are run in the bearwall environment which allows you to use all the usual bearwall syntax. Bearwall won't hold your hand and expects host.d configuration files to setup their own chains and insert them into the iptables firewall chain used by bearwall.
+
+A simple host.d config for enable ssh on all interfaces would look like this:
+
+    new_chain host-in
+    iptables_with_table --append fw-in --jump host-in
+    policy host-in ACCEPT --protocol tcp --destination-port ssh
 
 ## The interfaces.d directory
 
