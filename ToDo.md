@@ -16,7 +16,7 @@ Jamie's wishlist:
 Chris's wishlist:
 * Have stricter versions of udp-strict and tcp-strict
   * What do you want that's stricter about them?
-* Produce bearwall output (rule errors, etc) when init script is used
+* ~~Produce bearwall output (rule errors, etc) when init script is used~~
 * Have proper syslog support for bearwall output
 * ~~Don't take 40+ seconds to generate and apply a firewall to a machine with many rules/interfaces blocking forwarding the whole time~~
 
