@@ -1,3 +1,9 @@
+**2013-05-03: Brad Cowie & Chris Browning**
+
+* New firewall load modes have been introduced. The default mode now allows bearwall to load it's firewall rules atomically without preventing traffic from reaching the machine while firewall rules are being reloaded. Read bearwall.conf for full details.
+* Bearwall will now display errors instead of throwing them away allowing bad firewall rules to be found more easily.
+* There is a new debug mode for helping discover the root cause of a bearwall ruleset that causes bearwall to break (Usage: bearwall -d)
+
 **2013-03-27: Brad Cowie**
 
 * Support new logging styles
