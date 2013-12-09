@@ -1,3 +1,8 @@
+**2013-12-09: Brad Cowie**
+
+* Fix bug in init script that causes ip6tables to not be flushed on stop action.
+* Fix bug where NFLOG rules will never work.
+
 **2013-05-03: Brad Cowie & Chris Browning**
 
 * New firewall load modes have been introduced. The default mode now allows bearwall to load it's firewall rules atomically without preventing traffic from reaching the machine while firewall rules are being reloaded. Read bearwall.conf for full details.
