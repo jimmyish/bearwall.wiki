@@ -1,3 +1,7 @@
+## Homepage
+
+Please see our homepage for more details: http://bearwall.org/
+
 ## How to build and install the package
 
 Use a prebuild debian (or ubuntu) package if you can !
