@@ -129,21 +129,23 @@ Currently (as of version 1.0) there is a restriction in the use of ruleset in th
 
 ## FAQ
 
-Q
-Why do I get lots of messages saying "End of something" on my screen/in my syslog
-A
-You don't have a catch all rule for something in one of your class files. Look at the syslog messages carefully and see what interface they are dealing with and which rule you are missing.
+Q. Why do I get lots of messages saying "End of something" on my screen/in my syslog
+
+A. You don't have a catch all rule for something in one of your class files. Look at the syslog messages carefully and see what interface they are dealing with and which rule you are missing.
 
 
 ## Wishlist features
 
 These are all wishlist features which may or may not get implemented :)
 
-Renaming interfaces based on their category : "External0" "External1" "Internal1" "Internal2" etc - thusly when an interface comes up it is named by it's purpose. Useful for those machines that have 10+ interfaces and you can never remember which is which, also important when you have multiple ppp0, or VPN interfaces that may come up in any order (do you set the permissive rule on ppp0 or ppp1?)
+* Renaming interfaces based on their category : "External0" "External1" "Internal1" "Internal2" etc - thusly when an interface comes up it is named by it's purpose. Useful for those machines that have 10+ interfaces and you can never remember which is which, also important when you have multiple ppp0, or VPN interfaces that may come up in any order (do you set the permissive rule on ppp0 or ppp1?)
+  * Superceded by a udev where the file `/etc/udev/rules.d/70-persistent-net.rules` maps MAC addresses to interface names. With ppp interfaces, bring them up with 'unit N' in the command line, and they will take on that number. The other option is making a stanze in `/etc/network/interfaces` specifying a name, such as:  
 
-1. Superceded by a program whose name I forget which has a file of MAC->interfacenames and when run renames interfaces as required. Rather nifty.
-2. With ppp interfaces, bring them up with 'unit N' in the command line, and they will take on that number. Solves the problem nicely. You might need pppd 2.4.2.
-Some saner defaults : A simple default so if you run the script straight out of CVS it probably does what you want. Go get the deb if you need this.
-Use iptables-save and restore to speed shutdown/startup of script? : Not really worth the effort...
-Transparent support of ipv6 : Needs investigating
-Automatically load ip_nat_* modules : done
+    `auto internet`  
+    `iface internet inet ppp`  
+    `    provider dsl-provider`
+
+* Some saner defaults : A simple default so if you run the script straight out of CVS it probably does what you want. Go get the deb if you need this.
+* Use iptables-save and restore to speed shutdown/startup of script? : Not really worth the effort...
+* Transparent support of ipv6 : Needs investigating
+* Automatically load ip_nat_* modules : done
